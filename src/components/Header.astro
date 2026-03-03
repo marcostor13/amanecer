@@ -1,0 +1,42 @@
+---
+import { Icon } from 'astro-icon/components';
+---
+<header class="fixed w-full top-0 z-40 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between h-20">
+      
+      <!-- Logo -->
+      <a href="/" class="flex items-center gap-2 group">
+        <img 
+          src="/images/logo.png" 
+          alt="Amanecer Terapias Logo" 
+          class="h-12 w-auto object-contain transition-transform group-hover:scale-105"
+          onerror="this.src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiMwNDVGMzQiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMnYyIi8+PHBhdGggZD0ibTE5LjA3IDQuOTMtMS40MSAxLjQxIi8+PHBhdGggZD0iTTIyIDEyaC0yIi8+PHBhdGggZD0ibTE3LjY2IDE3LjY2IDEuNDEgMS40MSIvPjxwYXRoIGQ9Ik0xMiAyMnYtMiIvPjxwYXRoIGQ9Im00LjkzIDE5LjA3IDEuNDEtMS40MSIvPjxwYXRoIGQ9Ik0yIDEyaDIiLz48cGF0aCBkPSJtNC45MyA0LjkzIDEuNDEgMS40MSIvPjxwYXRoIGQ9Ik0xMiAxNmE0IDQgMCAxIDAgMC04IDQgNCAwIDAgMCAwIDgiLz48L3N2Zz4='"
+        />
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 font-body font-medium text-brand-neutral">
+        <a href="#filosofia" class="hover:text-brand-primary transition-colors">Filosofía Integrativa</a>
+        <a href="#sistema" class="hover:text-brand-primary transition-colors">Sistema de Sanación</a>
+        <a href="#beneficios" class="hover:text-brand-primary transition-colors">Beneficios y Valor</a>
+      </nav>
+
+      <!-- CTA Button -->
+      <div class="flex items-center gap-4">
+        <div class="hidden sm:flex items-center gap-2 text-brand-primary font-bold">
+          <Icon name="mdi:whatsapp" class="w-5 h-5" />
+          <span class="text-sm">+51 969 587 076</span>
+        </div>
+        <button 
+          x-data
+          @click="$dispatch('open-booking')"
+          class="bg-brand-primary text-white px-6 py-2.5 rounded-full font-bold text-sm hover:bg-brand-secondary hover:text-brand-primary transition-colors shadow-md transform hover:-translate-y-0.5"
+        >
+          Reserva Hoy
+        </button>
+      </div>
+
+    </div>
+  </div>
+</header>

@@ -1,0 +1,23 @@
+# Cursor Rules for Astro & Antigravity
+
+# Generic Rules
+- Always use `astro-icon` for icons. Do not use inline SVGs or other libraries unless specified.
+- Use native Astro `<Image />` component for all images to ensure automatic optimization.
+- **Branding (Amanecer)**: Use `brand-primary` (#045F34) for main headings and `brand-secondary` (#FEC501) for CTAs. Use `font-heading` (Outfit) for titles and `font-body` (Inter) for text.
+- Enforce semantic HTML (main, section, article, nav) for better accessibility and SEO.
+- Tailwind classes should be ordered logically (box model -> typography -> visual -> layout). use `prettier-plugin-tailwindcss` if available.
+- Separate Astro Frontmatter (---) from the HTML template clearly.
+
+# Accessibility
+- All images must have descriptive `alt` text.
+- Form elements must have associated labels or `aria-label`.
+- Ensure a contrast ratio of at least 4.5:1 for text.
+
+# Antigravity Interaction
+- When proposing UI changes, provide the full Astro component code.
+- Always include an 'Audit' step for conversion optimization.
+- For Hero sections, always propose at least two variations (A/B) based on Alex Hormozi's "Grand Slam Offer" framework.
+
+# Performance
+- Critical CSS should be inlined in the head for the landing page.
+- Load non-critical fonts with `swap` or `optional` display.

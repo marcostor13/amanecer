@@ -1,0 +1,71 @@
+---
+import { Icon } from 'astro-icon/components';
+---
+<section id="filosofia" class="py-24 bg-white relative">
+  <div class="container mx-auto px-4">
+    <div class="flex flex-col lg:flex-row items-center gap-16">
+      
+      <!-- Video / Image Profile Side -->
+      <div class="w-full lg:w-1/2" data-aos="fade-right">
+        <div class="relative rounded-3xl overflow-hidden aspect-[4/5] shadow-2xl group">
+          <!-- Placeholder profile image -->
+          <img 
+            src="https://images.unsplash.com/photo-1552697611-64e0ddae113a?q=80&w=2600&auto=format&fit=crop" 
+            alt="Gissella Milagros Huamán Celestino - Terapeuta Amanecer" 
+            class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+          />
+          <!-- Play button overlay for a future intro video -->
+          <div class="absolute inset-0 bg-brand-primary/20 flex items-center justify-center group-hover:bg-brand-primary/10 transition-colors cursor-pointer">
+             <div class="w-20 h-20 bg-white/90 backdrop-blur rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
+               <Icon name="mdi:play" class="w-10 h-10 text-brand-primary ml-1" />
+             </div>
+          </div>
+          <!-- Decorative element -->
+          <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-brand-accent rounded-full -z-10 blur-2xl opacity-50"></div>
+        </div>
+      </div>
+
+      <!-- Text Content Side -->
+      <div class="w-full lg:w-1/2">
+        <h2 class="text-4xl md:text-5xl font-heading font-extrabold text-brand-primary mb-6" data-aos="fade-up">
+          El cuerpo tiene la capacidad de <span class="text-brand-accent">sanarse a sí mismo</span>
+        </h2>
+        
+        <div class="space-y-6 text-lg font-body" data-aos="fade-up" data-aos-delay="100">
+          <p class="text-gray-900 font-medium">
+            La mayoría de las personas ignoran el estrés y los dolores musculares hasta que se convierten en enfermedades crónicas. 
+          </p>
+          <p class="font-bold text-gray-900 border-l-4 border-brand-secondary bg-brand-secondary/10 pl-4 py-3 rounded-r-lg">
+            No es solo un dolor de espalda; es tu cuerpo avisándote que algo en tu hígado, riñones o corazón no está bien.
+          </p>
+          <p class="text-gray-800">
+            Soy <strong class="text-gray-900">Gissella Milagros Huamán Celestino</strong>, y mi filosofía en <strong class="text-brand-primary">Amanecer Terapias</strong> se basa en la Sanación Natural con Jugos, Extractos Medicinales y terapias manuales ancestrales. No trato síntomas, busco el origen emocional y físico de tu dolor para erradicarlo desde la raíz.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-2 gap-6">
+          <div class="flex items-start gap-3" data-aos="fade-up" data-aos-delay="200">
+            <div class="w-10 h-10 rounded-lg bg-brand-accent/20 flex items-center justify-center shrink-0">
+               <Icon name="mdi:leaf" class="w-6 h-6 text-brand-primary" />
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-gray-900">100% Natural</h4>
+              <p class="text-sm text-gray-600 mt-1">Sin medicamentos invasivos.</p>
+            </div>
+          </div>
+          
+          <div class="flex items-start gap-3" data-aos="fade-up" data-aos-delay="300">
+            <div class="w-10 h-10 rounded-lg bg-brand-secondary/20 flex items-center justify-center shrink-0">
+               <Icon name="mdi:heart-pulse" class="w-6 h-6 text-brand-primary" />
+            </div>
+            <div>
+              <h4 class="font-heading font-bold text-gray-900">Atención Integral</h4>
+              <p class="text-sm text-gray-600 mt-1">Cuerpo, mente y energía.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>

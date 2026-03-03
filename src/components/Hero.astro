@@ -1,0 +1,59 @@
+---
+---
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+  <!-- Video Background Placeholder (Fallback if no video) -->
+  <div class="absolute inset-0 z-0 bg-brand-primary">
+    <!-- Replace src with actual video URL when available -->
+    <video 
+      autoplay 
+      loop 
+      muted 
+      playsinline 
+      class="absolute inset-0 w-full h-full object-cover opacity-40 mix-blend-overlay"
+      poster="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=2620&auto=format&fit=crop"
+    >
+      <source src="https://assets.mixkit.co/videos/preview/mixkit-woman-doing-yoga-on-a-yoga-mat-in-the-forest-4261-large.mp4" type="video/mp4" />
+    </video>
+    <div class="absolute inset-0 bg-gradient-to-t from-brand-primary via-brand-primary/80 to-transparent"></div>
+  </div>
+
+  <div class="container relative z-10 px-4 mx-auto text-center mt-20" data-aos="fade-up" data-aos-duration="1000">
+    <span class="inline-block py-1 px-3 rounded-full bg-brand-secondary/20 text-brand-secondary border border-brand-secondary/50 font-heading text-sm font-semibold tracking-wider uppercase mb-6" data-aos="fade-down" data-aos-delay="200">
+      Sanación Integral
+    </span>
+    
+    <h1 class="text-5xl md:text-7xl font-heading font-black text-white leading-tight mb-6 max-w-5xl mx-auto drop-shadow-lg" data-aos="zoom-in" data-aos-delay="400">
+      ¿Tu cuerpo está gritando lo que tu <span class="text-brand-secondary">boca calla</span>?
+    </h1>
+    
+    <p class="text-xl md:text-2xl font-body text-white/90 mb-10 max-w-3xl mx-auto leading-relaxed drop-shadow" data-aos="fade-up" data-aos-delay="600">
+      Recupera tu vitalidad y obtén un diagnóstico completo de tus órganos internos con nuestro <strong class="text-brand-secondary">Sistema de Sanación Integral "Amanecer"</strong> en solo 90 minutos.
+    </p>
+    
+    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center" data-aos="fade-up" data-aos-delay="800">
+      <button 
+        x-data
+        @click="$dispatch('open-booking')"
+        class="group relative bg-brand-secondary text-brand-primary px-8 py-5 rounded-full font-heading font-bold text-xl overflow-hidden shadow-[0_0_40px_rgba(254,197,1,0.4)] hover:shadow-[0_0_60px_rgba(254,197,1,0.6)] transition-all duration-300 transform hover:-translate-y-1 w-full sm:w-auto"
+      >
+        <span class="relative z-10 flex items-center justify-center gap-2">
+          ¡SÍ, QUIERO MI DIAGNÓSTICO!
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </span>
+        <div class="absolute inset-0 bg-white opacity-0 group-hover:opacity-20 transition-opacity duration-300"></div>
+      </button>
+      
+      <p class="text-white/70 text-sm md:hidden mt-2">Solo aceptamos 3 citas por día</p>
+    </div>
+  </div>
+
+  <!-- Scroll Indicator -->
+  <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center animate-bounce" data-aos="fade-in" data-aos-delay="1200">
+    <span class="text-white/60 text-xs font-semibold uppercase tracking-widest mb-2 font-heading">Descubre Más</span>
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-brand-secondary" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+    </svg>
+  </div>
+</section>

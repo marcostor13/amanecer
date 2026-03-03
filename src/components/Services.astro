@@ -1,0 +1,101 @@
+---
+import { Icon } from 'astro-icon/components';
+
+const services = [
+  {
+    title: "Diagnóstico Maestro de Reflexología Podal",
+    desc: "Identificamos el estado real de tu Hígado, Vesícula, Riñones, Estómago, Corazón y más a través de la planta de tus pies.",
+    icon: "mdi:foot-print"
+  },
+  {
+    title: "Sesión Doble de Masajes",
+    desc: "Relajante para la mente y Descontracturante para el cuerpo. Liberamos los nudos físicos acumulados.",
+    icon: "mdi:hand-back-left-outline"
+  },
+  {
+    title: "Ajuste de Quiropraxia",
+    desc: "Alineación estructural experta para liberar la presión nerviosa en tu columna vertebral y articulaciones.",
+    icon: "mdi:human-handsdown"
+  },
+  {
+    title: "Protocolo de Auriculoterapia",
+    desc: "Puntos de presión específicos en la oreja para un control profundo de ansiedad y balance energético instantáneo.",
+    icon: "mdi:ear-hearing"
+  }
+];
+
+const bonuses = [
+  {
+    title: "Sesión de Liberación Emocional",
+    desc: "Para soltar la carga mental que tensiona tus músculos. El estrés no resuelto se guarda en el cuerpo.",
+    icon: "mdi:brain"
+  },
+  {
+    title: "Terapia de Biomagnetismo",
+    desc: "Equilibra el pH de tu cuerpo mediante imanes de grado médico, combatiendo patógenos y acidez.",
+    icon: "mdi:magnet"
+  }
+]
+---
+<section id="sistema" class="py-24 bg-stone-100 relative overflow-hidden">
+  
+  <div class="container mx-auto px-4 relative z-10">
+    <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+      <span class="text-brand-secondary font-heading font-bold tracking-widest uppercase text-sm">Nuestra Oferta Irresistible</span>
+      <h2 class="text-4xl md:text-5xl font-heading font-black text-brand-primary mt-4 mb-6">
+        Paquete de Transformación Total <span class="text-brand-accent">Amanecer</span>
+      </h2>
+      <p class="text-xl font-body text-gray-800 font-medium">
+        En lugar de venderte una simple "sesión de masajes", te ofrecemos una solución integral de diagnóstico y sanación acelerada.
+      </p>
+    </div>
+
+    <!-- Core Services Grid -->
+    <div class="grid md:grid-cols-2 gap-8 mb-16">
+      {services.map((service, index) => (
+        <div 
+          class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group"
+          data-aos="fade-up"
+          data-aos-delay={index * 100}
+        >
+          <div class="w-14 h-14 rounded-full bg-brand-primary/5 flex items-center justify-center mb-6 group-hover:bg-brand-primary transition-colors duration-300">
+            <Icon name={service.icon} class="w-7 h-7 text-brand-primary group-hover:text-white transition-colors" />
+          </div>
+          <h3 class="text-xl font-heading font-bold text-gray-900 mb-3">{service.title}</h3>
+          <p class="text-brand-neutral leading-relaxed">{service.desc}</p>
+        </div>
+      ))}
+    </div>
+
+    <!-- The Stack (Bonuses) -->
+    <div class="bg-brand-primary rounded-3xl p-8 md:p-12 shadow-2xl relative overflow-hidden text-white" data-aos="zoom-in">
+      <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 32px 32px;"></div>
+      
+      <div class="relative z-10 flex flex-col lg:flex-row gap-12 items-center">
+        <div class="lg:w-1/3">
+          <div class="inline-flex items-center gap-2 bg-brand-secondary text-brand-primary px-4 py-2 rounded-full font-bold text-sm uppercase tracking-wide mb-4">
+            <Icon name="mdi:star" class="w-4 h-4" /> Solo este mes
+          </div>
+          <h3 class="text-3xl font-heading font-black mb-4 text-white">Bonos Aceleradores de Sanación</h3>
+          <p class="text-white/80 font-medium">Para maximizar el valor de tu transformación y eliminar cualquier barrera hacia tu salud, incluimos dos bonos que atacan el problema de raíz (lo emocional y lo magnético).</p>
+        </div>
+
+        <div class="lg:w-2/3 grid sm:grid-cols-2 gap-6 w-full">
+          {bonuses.map((bonus) => (
+            <div class="bg-white/10 backdrop-blur-sm border border-white/20 p-6 rounded-2xl">
+              <div class="flex justify-between items-start mb-4">
+                <div class="w-12 h-12 bg-brand-secondary rounded-xl flex items-center justify-center">
+                  <Icon name={bonus.icon} class="w-6 h-6 text-brand-primary" />
+                </div>
+                <span class="bg-green-500/20 text-green-300 px-3 py-1 rounded-full text-xs font-bold uppercase">Gratis</span>
+              </div>
+              <h4 class="font-heading font-bold text-xl mb-2 text-white">{bonus.title}</h4>
+              <p class="text-white/80 text-sm font-medium">{bonus.desc}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
